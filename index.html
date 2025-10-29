@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StudentStartups Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1 class="title">Student<span class="accent">Startups</span> Club</h1>
+      <p class="subtitle">Build ideas. Launch projects. Learn business—together.</p>
+      <a href="#join" class="cta">Join the Club</a>
+    </div>
+  </header>
+
+    <main>
+      <section class="container grid">
+        <article class="card">
+          <h2>About Us</h2>
+          <p>
+            We’re a student-led community for makers, coders, designers, and future founders.
+            Weekly meetups, workshops, and build nights help you turn ideas into MVPs.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>What We Do</h2>
+          <ul class="list">
+            <li>Startup basics & pitch practice</li>
+            <li>No-code & code-along build sessions</li>
+            <li>Guest speakers & demo days</li>
+          </ul>
+        </article>
+
+        <article class="card counter-card">
+          <h2>Click Counter</h2>
+          <p>How many times did you click?</p>
+
+          <div class="counter-wrap">
+            <button id="clickBtn" class="btn">Click me</button>
+            <div class="count" aria-live="polite">
+              <span id="countDisplay">0</span>
+            </div>
+          </div>
+
+          <div class="tiny">
+            <button id="resetBtn" class="link-btn" type="button" aria-label="Reset counter">Reset</button>
+          </div>
+        </article>
+      </section>
+
+      <section id="join" class="container card">
+        <h2>Join Us</h2>
+        <p>
+          Meetings every Wednesday after school. Bring your curiosity!
+          Drop your email below to get updates.
+        </p>
+        <form class="inline-form" onsubmit="return false;">
+          <input type="email" placeholder="you@school.edu" aria-label="Email" />
+          <button class="btn" type="submit">Get Updates</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> StudentStartups Club · Vancouver</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
