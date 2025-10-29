@@ -39,3 +39,15 @@
   // First paint
   render();
 })();
+
+// --- Current Time Clock ---
+function updateTime() {
+  const now = new Date();
+  const formatted = now.toLocaleTimeString();
+  document.getElementById("timeDisplay").textContent = formatted;
+}
+
+// Update every second
+setInterval(updateTime, 1000);
+updateTime();
+
